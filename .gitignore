@@ -1,0 +1,36 @@
+# 数据集目录
+food-101/
+data/
+datasets/data/
+
+# 缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.cache/
+caches/
+*.log
+
+# 模型文件
+models/
+*.pth
+*.pt
+*.ckpt
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python 环境
+venv/
+env/
+ENV/
+.env
+
+# 其他
+.DS_Store
+Thumbs.db
